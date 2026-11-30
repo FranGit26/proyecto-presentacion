@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página de presentación</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="contenedor">
+      <header class="perfil">
+        <img src="https://placeholder.com" alt="Mi foto de perfil" class="foto" />
+        <div class="info">
+          <h1>Hola soy Francisco J. Villalba</h1>
+          <p>Practicante de desarrollo web</p>
+        </div>
+      </header>
+
+      <!--Lista de intereses-->
+
+      <section class="intereses">
+        <h2>Mis intereses</h2>
+        <ul class="intereses-lista">
+          <li>Programación</li>
+          <li>Fútbol</li>
+          <li>Familia</li>
+          <li>Amigos</li>
+          <li>Videojuegos</li>
+        </ul>
+      </section>
+
+      <!--Formulario de contacto-->
+      <section class="contacto">
+        <h2>Contacto</h2>
+        <form action="#" method="post" class="formulario">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre..." required />
+
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="ejemplo@gmail.com" required />
+
+          <label for="mensaje">Mensaje</label>
+          <textarea name="mensaje" id="mensaje" rows="4" placeholder="Escribí tu mensaje..." required></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </div>
+  </body>
+</html>
