@@ -76,3 +76,26 @@ h2 {
     font-weight: 600;
     font-size: 0.9rem;
 }
+
+.formulario input, .formulario textarea {
+    padding: 10px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.formulario button {
+    background-color: #4f52ffd2;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.formulario button:hover {
+    background-color: #292cd0d2;
+}
