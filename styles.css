@@ -85,13 +85,13 @@ h2 {
 }
 
 .formulario button {
-    background-color: #4f52ffd2;
+    background-color: #281fd6;
     color: white;
-    border: none;
     padding: 12px;
-    border-radius: 8px;
     font-size: 1rem;
     font-weight: bold;
+    border: none;
+    border-radius: 8px;
     cursor: pointer;
     margin-top: 8px;
 }
@@ -99,3 +99,15 @@ h2 {
 .formulario button:hover {
     background-color: #292cd0d2;
 }
+
+@media (max-width: 600px) {
+    .perfil {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.contenedor {
+    padding: 20px;
+}
+
